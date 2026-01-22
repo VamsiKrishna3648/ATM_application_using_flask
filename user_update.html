@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Update</title>
+  <link rel="stylesheet" href="../static/user_update.css">
+</head>
+<body>
+  <div class="update-container">
+    <h2>Update User Details</h2>
+      <div class="form-group">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" placeholder="Enter your username" required>
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Enter new password" required>
+      </div>
+
+      <div class="form-group">
+        <label for="pinno">PIN No</label>
+        <input type="password" id="pinno" name="pinno" placeholder="Enter your PIN" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email ID</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+      </div>
+
+      <button onclick="updateUser()">Update User</button>
+
+      <p id="output"></p>
+   </div>
+
+  <script>
+    // PUT Request
+    function updateUser() {
+      const username = document.getElementById("username").value;
+      const userData = {
+        username:document.getElementById("username").value,
+        password: document.getElementById("password").value,
+        pinno: document.getElementById("pinno").value,
+        email: document.getElementById("email").value
+      };
+
+      fetch(`{{url_for('user_update')}}`, {
+        method: "PUT",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify(userData)
+      })
+      .then(response => response.json())
+      .then(data => {
+        document.getElementById("output").innerText = JSON.stringify(data);
+      })
+      .catch(err => console.error(err));
+    }
+    </script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transaction Statement</title>
+  <link rel="stylesheet" href="../static/statement.css">
+</head>
+<body>
+
+  <h2>Deposit Statements</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Deposit Amount</th>
+        <th>Time</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for i in deposit_statement %}
+      <tr>
+        <td class="deposit">${{i[0]}}</td>
+        <td>{{i[1]}}</td>
+      </tr>
+
+      {% endfor %}
+
+    </tbody>
+  </table>
+
+  <h2>Withdraw Statements</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Withdraw Amount</th>
+        <th>Time</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for i in withdraw_statement %}
+      <tr>
+        <td class="withdraw">${{i[0]}}</td>
+        <td>{{i[1]}}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+
+</body>
+</html>

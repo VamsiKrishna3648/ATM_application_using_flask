@@ -1,0 +1,66 @@
+body{
+            margin: 0;
+            padding: 0;
+        }
+        ul{
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color:#333333;
+        }
+        ul li{
+            float: left;
+        }
+        ul li a{
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+        ul li a:hover{
+            background-color: #111111;
+        }
+
+        .profile {
+            display: flex;              /* Places items in a row */
+            align-items: center;        /* Vertically centers icon and text */
+            gap: 8px;                   /* Space between icon and username */
+        }
+
+        .profile i {
+            font-size: 20px;            /* Adjust icon size */
+            color: #333;                /* Icon color */
+        }
+
+        .username {
+            font-size: 18px;
+            font-weight: 500;
+            color: #222;
+    }
+
+        .content {
+            flex-grow: 1;
+            padding: 30px;
+            background-color: #f4f6f8;
+            overflow-y: auto;
+        }
+
+        .content section {
+            margin-bottom: 40px;
+        }
+
+        button {
+            padding: 10px 15px;
+            background-color: #ff4d4d;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        button:hover {
+            background-color: #e60000;
+        }
+

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ATM Login</title>
+  <link rel="stylesheet" href="../static/login.css">
+</head>
+<body>
+
+  <div class="container">
+    <!-- Left Image -->
+    <div class="image-container">
+      <img src="https://img.freepik.com/premium-vector/illustration-vector-graphic-cartoon-character-login_516790-1261.jpg" alt="ATM Login">
+    </div>
+
+    <!-- Right Form -->
+    <div class="form-container">
+      <h1>Login to Your Account</h1>
+      <form action="/login" method="post">
+        <input type="text" id="username" name="username" placeholder="Enter Username" required>
+        <input type="password" id="password" name="password" placeholder="Enter Password" required>
+        <input type="number" id="pinno" name="pinno" placeholder="Enter 4-digit PIN" maxlength="4" required>
+        <button type="submit">Login</button>
+      </form>
+      <p>Don’t have an account? <a href="{{url_for('register')}}">Register</a></p>
+    </div>
+  </div>
+
+</body>
+</html>

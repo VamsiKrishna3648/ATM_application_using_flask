@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ATM Application - Home</title>
+  <link rel="stylesheet" href="../static/home.css">
+  <style>
+    
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="image-container">
+      <img src="https://as1.ftcdn.net/jpg/01/68/00/68/1000_F_168006864_63s3gEkrUfsI9TbPcOWq9EuGQRTZv5Er.jpg" alt="ATM Image">
+    </div>
+
+    <div class="content">
+      <h1>Welcome to Smart ATM</h1>
+      <p>Secure, Simple, and Smart Banking — manage your money with ease.</p>
+
+      <div class="buttons">
+        <a href="{{url_for('register')}}">Register</a>
+        <a href="{{url_for('login')}}">Login</a>
+        <a href="{{url_for('user_update')}}">User Update</a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
